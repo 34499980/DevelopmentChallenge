@@ -8,7 +8,7 @@ namespace DevelopmentChallenge.Data.Interfaces
 {
     public interface IMostrarFormas
     {
-        string ObtenerLinea(int cantidad, decimal area, decimal perimetro, string idioma);
+        string ObtenerLinea(string idioma);
         string TraducirForma(int cantidad, string idioma);
     }
 }

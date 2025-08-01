@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace DevelopmentChallenge.Data.Classes.FormasImpresion
 {
-    public class TrapecioImpresion
+    public class TrapecioImpresion: IMostrarFormas
     {
         public  int cantidad;
         public  decimal area;

@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\DevelopmentChallenge\\Source\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|c:\\proyectos\\developmentchallenge\\source\\developmentchallenge.data\\classes\\formasimpresion\\trianguloequilateroimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|solutionrelative:developmentchallenge.data\\classes\\formasimpresion\\trianguloequilateroimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|c:\\proyectos\\developmentchallenge\\source\\developmentchallenge.data\\classes\\formasimpresion\\trapecioimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|solutionrelative:developmentchallenge.data\\classes\\formasimpresion\\trapecioimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|c:\\proyectos\\developmentchallenge\\source\\developmentchallenge.data\\classes\\formasimpresion\\cuadradoimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|solutionrelative:developmentchallenge.data\\classes\\formasimpresion\\cuadradoimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|c:\\proyectos\\developmentchallenge\\source\\developmentchallenge.data\\classes\\formasimpresion\\circuloimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|solutionrelative:developmentchallenge.data\\classes\\formasimpresion\\circuloimpresion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|c:\\proyectos\\developmentchallenge\\source\\developmentchallenge.data\\interfaces\\imostrarformas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|solutionrelative:developmentchallenge.data\\interfaces\\imostrarformas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|c:\\proyectos\\developmentchallenge\\source\\developmentchallenge.data\\interfaces\\iformageometrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B21A8F24-C7E0-4E69-B1D7-B424237DC216}|DevelopmentChallenge.Data\\DevelopmentChallenge.Data.csproj|solutionrelative:developmentchallenge.data\\interfaces\\iformageometrica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrianguloEquilateroImpresion.cs",
+              "DocumentMoniker": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrianguloEquilateroImpresion.cs",
+              "RelativeDocumentMoniker": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrianguloEquilateroImpresion.cs",
+              "ToolTip": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrianguloEquilateroImpresion.cs",
+              "RelativeToolTip": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrianguloEquilateroImpresion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T13:51:57.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrapecioImpresion.cs",
+              "DocumentMoniker": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrapecioImpresion.cs",
+              "RelativeDocumentMoniker": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrapecioImpresion.cs",
+              "ToolTip": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrapecioImpresion.cs",
+              "RelativeToolTip": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\TrapecioImpresion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T13:51:53.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CuadradoImpresion.cs",
+              "DocumentMoniker": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CuadradoImpresion.cs",
+              "RelativeDocumentMoniker": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CuadradoImpresion.cs",
+              "ToolTip": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CuadradoImpresion.cs",
+              "RelativeToolTip": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CuadradoImpresion.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAoAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T13:51:48.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CirculoImpresion.cs",
+              "DocumentMoniker": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CirculoImpresion.cs",
+              "RelativeDocumentMoniker": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CirculoImpresion.cs",
+              "ToolTip": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CirculoImpresion.cs",
+              "RelativeToolTip": "DevelopmentChallenge.Data\\Classes\\FormasImpresion\\CirculoImpresion.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAoAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T13:51:20.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMostrarFormas.cs",
+              "DocumentMoniker": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Interfaces\\IMostrarFormas.cs",
+              "RelativeDocumentMoniker": "DevelopmentChallenge.Data\\Interfaces\\IMostrarFormas.cs",
+              "ToolTip": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Interfaces\\IMostrarFormas.cs",
+              "RelativeToolTip": "DevelopmentChallenge.Data\\Interfaces\\IMostrarFormas.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAoAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T13:51:14.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IFormaGeometrica.cs",
+              "DocumentMoniker": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Interfaces\\IFormaGeometrica.cs",
+              "RelativeDocumentMoniker": "DevelopmentChallenge.Data\\Interfaces\\IFormaGeometrica.cs",
+              "ToolTip": "C:\\Proyectos\\DevelopmentChallenge\\Source\\DevelopmentChallenge.Data\\Interfaces\\IFormaGeometrica.cs",
+              "RelativeToolTip": "DevelopmentChallenge.Data\\Interfaces\\IFormaGeometrica.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T13:49:31.519Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 921,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-﻿using DevelopmentChallenge.Data.Providers;
+﻿using DevelopmentChallenge.Data.Interfaces;
+using DevelopmentChallenge.Data.Providers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace DevelopmentChallenge.Data.Classes.FormasImpresion
 {
-    public class TrianguloEquilateroImpresion
+    public class TrianguloEquilateroImpresion: IMostrarFormas
     {
         public int cantidad;
         public decimal area;
